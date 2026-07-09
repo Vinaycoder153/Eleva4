@@ -1,0 +1,23 @@
+# Gradle files
+.gradle/
+build/
+*/build/
+**/build/
+**/.gradle/
+
+# Android Studio/IntelliJ
+.idea/
+*.iml
+*.iws
+out/
+
+# Local configuration
+local.properties
+
+# Log files
+*.log
+
+# Built/compiled outputs
+*.class
+*.apk
+*.aar

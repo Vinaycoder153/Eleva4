@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "258743027287",
+    "project_id": "studio-8330199967-e6494",
+    "storage_bucket": "studio-8330199967-e6494.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:258743027287:android:550291b7919e5688848512",
+        "android_client_info": {
+          "package_name": "st.ospro.spy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZjOMPLoIoFVUFNU0wcoom23xhGYYzcWA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
